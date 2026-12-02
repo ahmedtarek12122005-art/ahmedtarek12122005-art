@@ -30,6 +30,5 @@ RAY GROUP — Prompt Engineering · AI Automation · Advanced AI Automation
 - واتساب: ‎+20 1096741376
 - الإيميل: ahmedtarek12122005@gmail.com
 - لينكدإن: [linkedin.com/in/tarek-ahmed-0822a9300](https://www.linkedin.com/in/tarek-ahmed-0822a9300)
-- تيك توك: ‎@tarekahmed8671
 
 المقطم، القاهرة — متاح لشغل فريلانس
