@@ -30,6 +30,7 @@ RAY GROUP — Prompt Engineering · AI Automation · Advanced AI Automation
 
 ## تواصل
 
+- السيرة الذاتية (CV): [TAREK_AHMED_MOHAMED_ISMAIL_CV.pdf](https://ahmedtarek12122005-art.github.io/TAREK_AHMED_MOHAMED_ISMAIL_CV.pdf)
 - الموقع: https://ahmedtarek12122005-art.github.io/
 - واتساب: ‎+20 1096741376
 - الإيميل: ahmedtarek12122005@gmail.com
