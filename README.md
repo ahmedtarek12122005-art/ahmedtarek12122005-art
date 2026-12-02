@@ -16,6 +16,10 @@
 - الورك فلو: [elkhattab-n8n-workflows](https://github.com/ahmedtarek12122005-art/elkhattab-n8n-workflows)
 - الموقع: [ahmedtarek12122005-art.github.io](https://ahmedtarek12122005-art.github.io/)
 
+## مشاريع تانية على GitHub
+
+**[n8n-automation-workflows](https://github.com/ahmedtarek12122005-art/n8n-automation-workflows)**: 6 ورك فلوهات — بوت تيليجرام بوكيل ذكاء اصطناعي بيرد على الرسايل والصوتيات، بوت واتساب، ناشر سوشيال تلقائي على 6 منصات، وإيميلات تلقائية (تذكير مجدول + تأكيد اشتراك).
+
 ## المهارات
 
 n8n · Prompt Engineering · Telegram Bot API · Google Sheets · Gemini AI · Docker · Webhooks
